@@ -24,4 +24,27 @@
     - Colour code subjects/modules
     - 📌 Get wireframes into Notion
 
+## Meeting 3 - 17 Oct 2024
+
+- Recapped weeks work
+- MSCW
+    - Must have, Should have, Could have, Won't have
+- Possible features
+    - Include pics of room w/ room description
+    - List of facilities in rooms
+- Timetable Generation
+    - Have actual timetable of manipulation that encapsulates all
+    - Store student, room and lecturer timetables separately (treat like cache)
+- Research other timetables and how they work
+- Timetabling is considered a "Hard" or "NP" problem
+    - Look at how others have solved issue
+- Papers of note:
+    - https://ieeexplore.ieee.org/document/8393102
+    - https://www.unitime.org/papers/patat07.pdf
+- Going forward
+    - Modeling data
+         - What is a timetable really? What is a class?
+         - Create a team dictionary of terms
+![PXL_20241017_144237310](https://github.com/user-attachments/assets/cee93309-3b7a-4507-addc-5d6b70bb2c98)
+
 # November
