@@ -9,4 +9,4 @@
 
 ## Kiosk View
 
-![image](https://github.com/user-attachments/assets/f8c6484a-59cc-4a9e-a052-1ebe84c4429f)
+![image](https://github.com/user-attachments/assets/42d52068-c644-449e-860c-6c0d2f89af9a)
