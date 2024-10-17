@@ -8,3 +8,4 @@ All notes in relation to the project should be stored here. Reference [markdown 
 [[Architecture Diagram]] <br>
 [[User Personas]] <br>
 [[User Stories]] <br>
+[[UI/UX]] <br>
