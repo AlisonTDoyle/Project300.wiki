@@ -47,4 +47,29 @@
          - Create a team dictionary of terms
 ![PXL_20241017_144237310](https://github.com/user-attachments/assets/cee93309-3b7a-4507-addc-5d6b70bb2c98)
 
+## Meeting 4 - 24 Oct 2024
+
+- Application Demo
+    - Be able to expand timetable/zoom in/narrow down info provided
+    - Horizontal view?
+    - Look at other apps
+    - Be able to change timetable views (1 day/working week/whole week)
+- Analyse current timetable is so slow
+    - Take video of current timetable jic it changes
+- TODO: Talk to Keith about timetables
+- [iCAL](https://calendargeek.com/a-deep-dive-into-ical-understanding-the-format-and-its-benefits)
+    - Lets calendars between different OS and calendar applications
+    - [Official Site](https://icalendar.org)
+    - [Specification](https://datatracker.ietf.org/doc/html/rfc5545#autoid-50)
+- TODO: Create communication and conflict charter
+- Tasks for Halloween Break
+    - Sam:     ✨Beautify✨ front-end (Adding more views, moving away from hardcoded data, fit timetable onto one page)
+    - Alison:  ~~Authentication Pages (Sign Up/Login/Forgot Password)~~ Admin dashboard, research timetables
+    - Tristan: Mongo related lambdas
+    - Ronan:   Finish porting database
+- Discussed variables that will be passed to the front end
+- Data to hold => room no, lecture, class groups, start time, end time
+
+***
+
 # November
