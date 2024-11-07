@@ -70,6 +70,16 @@
 - Discussed variables that will be passed to the front end
 - Data to hold => room no, lecture, class groups, start time, end time
 
+## Meeting 5 - 07 Nov 2024
+
+- New Timetable
+    - How does this affect us?
+    - We have documented evidence of 
+- ❗ MESSAGE KEITH AND MEAVE KELLY
+    - Meeting w/ meave will more than likely be on teams bc she works mainly on remote
+- IcAL Could be embedded with outlook
+    - ICS file
+
 ***
 
 # November
