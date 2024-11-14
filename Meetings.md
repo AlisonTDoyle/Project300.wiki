@@ -89,3 +89,35 @@
 ## Meeting 6 - 14 Nov 2024
 - Pre Meeting Prep
 ![image](https://github.com/user-attachments/assets/0122b1ba-b75f-4b98-a843-7f989897516a)
+- Admin Dashboard
+    - Improve UI (Hover effect/select effect)
+    - Justification for using fullcalendar.js (why this library and not x, how did you discover it)
+    - Add more details about class to calendar (lecturer name/class location/facilities)
+    - How will we handle clashes? Lecturer/students/room double booked
+- Main View
+    - Add 1 day view
+- Talk with access office
+    - Could inform how to adjust timetable to account for people w/ disabilities (time keeping/visual??/autism)
+- ❗ MESSAGE KEITH A/ TIMETABLE
+- Lambda
+    - ❗ ALISON NEEDS TO TALK TO TRISTAN ABOUT SHAPE OF TIMETABLE DATA
+    - Discussed shape:
+```
+{
+    _id: event.id,
+    name: event.name, // Convert to ModuleName?
+    code: event.code // Convert to ModuleCode?
+    id: event.id // Program ID
+    // Potential fields
+    // Day of week
+    // Time
+    // Week number
+    // Location
+    // Lecture
+}
+```
+    - 
+- Things to think about during demo
+    - For demo be aware of what code is "ours" vs what have we taken from libraries
+    - Not going to take time zones into account because x, y, z...
+    - ❗ LOOK AT ICAL
