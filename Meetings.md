@@ -70,6 +70,10 @@
 - Discussed variables that will be passed to the front end
 - Data to hold => room no, lecture, class groups, start time, end time
 
+***
+
+# November
+
 ## Meeting 5 - 07 Nov 2024
 
 - New Timetable
@@ -79,7 +83,9 @@
     - Meeting w/ meave will more than likely be on teams bc she works mainly on remote
 - IcAL Could be embedded with outlook
     - ICS file
+![image](https://github.com/user-attachments/assets/31838b15-1514-41c2-8b27-b0366dd8f3d5)
+![image](https://github.com/user-attachments/assets/e38a10e7-2601-4d46-9e10-3a4ee2017932)
 
-***
-
-# November
+## Meeting 6 - 14 Nov 2024
+- Pre Meeting Prep
+![image](https://github.com/user-attachments/assets/0122b1ba-b75f-4b98-a843-7f989897516a)
