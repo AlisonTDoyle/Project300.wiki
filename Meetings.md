@@ -121,3 +121,18 @@
     - For demo be aware of what code is "ours" vs what have we taken from libraries
     - Not going to take time zones into account because x, y, z...
     - ❗ LOOK AT ICAL
+## Meeting 7 - 21 Nov 2024
+### Meeting with Maeve and Keith
+- Discussed what Maeve talked about
+- Informative on DB model
+> ⚠️ Message Marcus
+> Might get more info about new timetable development
+### Database
+- Need to decide relational or Mongo
+- Lead by Tristan
+- Research querying in Mongo
+- Do up relationship diagram
+### Architecture Diagram
+> ⚠️ Need to re-do architecture diagram
+>  - Should focus on deployment
+>  - Remove GitHub from it
