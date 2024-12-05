@@ -136,3 +136,26 @@
 > ⚠️ Need to re-do architecture diagram
 >  - Should focus on deployment
 >  - Remove GitHub from it
+## Meeting 8 - 28 Nov 2024
+- Showed progress made over week
+> ⚠️ Move from local data to file stored on internet. Small HTTP GET and POST 
+### Presentation
+- Introduction
+    - Who are we?
+        - See people/talking heads
+    - Why a timetable/why this project
+- Main Content
+    - Requirements  (and their gathering)
+    - Domain knowledge (interviews, competitors, hard problem)
+    - technical (why use x, y, z)
+- Conclusion
+    - problems encountered
+    - future plans
+### Architecture Diagram
+> ⚠️ Update architecture diagram
+> - Don’t include S3 buckets unless data is coming from them (currently they are displaying deployment so unnecessary)
+> - 3-Tier architecture
+- Use diagram in presentation
+- Can talk about how it looks now vs how it’ll look in the future
+### Misc.
+- Discussed current lambda functions
