@@ -1,2 +1,2 @@
 Diagram as of 16 Oct 2024
-![image](https://github.com/user-attachments/assets/f1a4fc02-618f-4ba9-b64e-ce4de1ffc9f2)
+![ArchitectureDiagram_05Dec2024](https://github.com/user-attachments/assets/108b3ac1-ec1d-4266-803a-f54a2e605f63)
