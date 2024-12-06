@@ -2,7 +2,7 @@
 
 ## 🧑‍🎓 Student
 
-Thomas is a first year student at ATU. He is currently attending a business course at the Sligo campus. He’s only been a student for a few days bit he feels like he’s already getting to grips with the student life. While he is prioritising his studies, he is also trying to get involved with the college social scene. He has a strong start as many of his friends from secondary school are also attending the same campus albeit enrolled in other courses. He wants to still maintain these friendships while forging new ones.
+Thomas is a first year student at ATU. He is currently attending a business course at the Sligo campus. He’s only been a student for a few days but he feels like he is already getting to grips with the student life. While he is prioritising his studies, he is also trying to get involved with the college social scene. He has a strong start as many of his friends from secondary school are also attending the same campus albeit enrolled in other courses. He wants to still maintain these friendships while forging new ones.
 
 ## 🧑‍🏫 Lecturer
 
